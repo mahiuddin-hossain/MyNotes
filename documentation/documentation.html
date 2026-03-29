@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Documentation - MyNote</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        /* Cover Page Styles */
+        .cover-page {
+            text-align: center;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 40px;
+            margin-bottom: 40px;
+        }
+
+        .cover-page h1 {
+            font-size: 32px;
+            color: #1f2937;
+            margin-bottom: 10px;
+        }
+
+        .cover-page h2 {
+            font-size: 20px;
+            color: #4b5563;
+            font-weight: 400;
+            margin-top: 0;
+            border: none;
+        }
+
+        .info-section {
+            display: flex;
+            justify-content: space-between;
+            text-align: left;
+            margin-top: 40px;
+            background: #f9fafb;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .info-box p {
+            margin: 5px 0;
+        }
+
+        /* Documentation Styles */
+        h2 {
+            color: #2563eb;
+            border-bottom: 2px solid #eff6ff;
+            padding-bottom: 8px;
+            margin-top: 40px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Code Block Styles */
+        pre {
+            background-color: #1e293b;
+            color: #f8fafc;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 14px;
+        }
+
+        code {
+            background-color: #f1f5f9;
+            color: #ef4444;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 14px;
+        }
+
+        pre code {
+            background-color: transparent;
+            color: inherit;
+            padding: 0;
+        }
+
+        /* Warning Box */
+        .warning-box {
+            background-color: #fef2f2;
+            border-left: 5px solid #ef4444;
+            padding: 15px 20px;
+            margin-top: 30px;
+            border-radius: 0 8px 8px 0;
+            color: #991b1b;
+        }
+
+        .warning-box h3 {
+            margin-top: 0;
+            color: #b91c1c;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Cover Page Section -->
+        <div class="cover-page">
+            <h1>Project Documentation</h1>
+            <h2><strong>Project Title:</strong> MyNote - Full Stack Note Taking Web Application</h2>
+            
+            <div class="info-section">
+                <div class="info-box">
+                    <strong>Submitted To:</strong>
+                    <p>[Teacher's Name]</p>
+                    <p>[Designation, e.g., Lecturer]</p>
+                    <p>Department of Computer Science</p>
+                    <p>[University Name]</p>
+                </div>
+                <div class="info-box">
+                    <strong>Submitted By:</strong>
+                    <p>Name: [Your Name]</p>
+                    <p>ID: [Your ID]</p>
+                    <p>Batch: [Your Batch]</p>
+                    <p>[University Name]</p>
+                </div>
+            </div>
+            <p style="margin-top: 20px; color: #6b7280;"><strong>Date of Submission:</strong> [Submission Date]</p>
+        </div>
+
+        <!-- Section 1 -->
+        <h2>📌 ১. প্রজেক্টের ধারণা (Project Overview)</h2>
+        <p><strong>MyNote</strong> হলো একটি ফুল-স্ট্যাক ওয়েব অ্যাপ্লিকেশন, যেখানে ইউজার রেজিস্ট্রেশন করে লগইন করতে পারবে এবং নিজের পার্সোনাল নোট সেভ করে রাখতে পারবে।</p>
+        
+        <p><strong>টেকনোলজি স্ট্যাক:</strong></p>
+        <ul>
+            <li><strong>Frontend:</strong> HTML, CSS (Custom Minimal UI), Vanilla JavaScript</li>
+            <li><strong>Backend:</strong> Node.js, Express.js</li>
+            <li><strong>Database:</strong> MySQL (XAMPP Local Server)</li>
+        </ul>
+
+        <p><strong>ফিচারসমূহ:</strong></p>
+        <ul>
+            <li>ইউজার রেজিস্ট্রেশন এবং লগইন সিস্টেম।</li>
+            <li>Full CRUD Operation (নোট তৈরি, পড়া, এডিট এবং ডিলিট করা)।</li>
+            <li>মিনিমাল ও মডার্ন UI (Floating Action Button, Custom Modal)।</li>
+            <li>নোট না থাকলে সুন্দর "Empty State" (SVG Icon) প্রদর্শন।</li>
+            <li>Connection Pool ব্যবহার করে নিরাপদ ডাটাবেস হ্যান্ডলিং।</li>
+        </ul>
+
+        <!-- Section 2 -->
+        <h2>📌 ২. প্রয়োজনীয় সফটওয়্যার (Prerequisites)</h2>
+        <p>প্রজেক্টটি রান করার আগে আপনার কম্পিউটারে নিচের সফটওয়্যারগুলো ইন্সটল থাকতে হবে:</p>
+        <ul>
+            <li><strong>Node.js</strong> (ব্যাকএন্ড রান করার জন্য)</li>
+            <li><strong>XAMPP</strong> (লোকাল MySQL ডাটাবেসের জন্য)</li>
+            <li><strong>Visual Studio Code (VS Code)</strong> (কোড এডিটর হিসেবে)</li>
+        </ul>
+
+        <!-- Section 3 -->
+        <h2>📌 ৩. ফোল্ডার স্ট্রাকচার (Folder Structure)</h2>
+        <p>পুরো কাজ শেষে ফোল্ডার স্ট্রাকচারটি এমন দেখাবে:</p>
+<pre>
+MyNote/
+ │
+ ├── node_modules/         (npm install করার পর অটো আসবে)
+ ├── package.json          (npm init করার পর অটো আসবে)
+ ├── server.js             (ব্যাকএন্ড কোড)
+ │
+ └── frontend/             (ফ্রন্টএন্ড ফোল্ডার)
+     ├── style.css
+     ├── register.html
+     ├── login.html
+     ├── index.html
+     ├── auth.js
+     └── app.js
+</pre>
+
+        <!-- Section 4 -->
+        <h2>📌 ৪. ডাটাবেস সেটআপ (Database Setup)</h2>
+        <ul>
+            <li>আপনার <strong>XAMPP Control Panel</strong> ওপেন করে <strong>Apache</strong> এবং <strong>MySQL</strong> Start করুন।</li>
+            <li>ব্রাউজারে গিয়ে টাইপ করুন: <code>http://localhost/phpmyadmin</code></li>
+            <li><strong>New</strong> এ ক্লিক করে ডাটাবেসের নাম দিন <code>mynote_db</code>, তারপর Create এ ক্লিক করুন।</li>
+            <li>এবার উপরের <strong>SQL</strong> ট্যাবে ক্লিক করে নিচের কোডটি পেস্ট করুন এবং <strong>Go</strong> বাটনে ক্লিক করুন:</li>
+        </ul>
+<pre><code>
+-- Users টেবিল তৈরি
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL
+);
+
+-- Notes টেবিল তৈরি
+CREATE TABLE notes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT NOT NULL,
+    title VARCHAR(255) NOT NULL,
+    content TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+</code></pre>
+
+        <!-- Section 5 -->
+        <h2>📌 ৫. ব্যাকএন্ড সেটআপ (Node.js & Express)</h2>
+        <ul>
+            <li><strong>VS Code</strong> এ <code>MyNote</code> ফোল্ডারটি ওপেন করুন।</li>
+            <li>টার্মিনাল ওপেন করে নিচের কমান্ডটি দিন:</li>
+        </ul>
+<pre><code>npm init -y</code></pre>
+        <ul>
+            <li>এবার প্রয়োজনীয় প্যাকেজগুলো ইন্সটল করুন:</li>
+        </ul>
+<pre><code>npm install express mysql2 cors body-parser</code></pre>
+        <ul>
+            <li>প্রজেক্টের ডিরেক্টরিতে <code>server.js</code> নামে ফাইল তৈরি করে ব্যাকএন্ড কোড পেস্ট করুন।</li>
+        </ul>
+
+        <!-- Section 6 -->
+        <h2>📌 ৬. ফ্রন্টএন্ড সেটআপ (UI and Client Side)</h2>
+        <ul>
+            <li><code>MyNote</code> ফোল্ডারের ভেতরে <code>frontend</code> নামে নতুন ফোল্ডার তৈরি করুন।</li>
+            <li>এর ভেতরে HTML, CSS এবং JS ফাইলগুলো (register, login, index, style, app, auth) তৈরি করে কোড পেস্ট করুন।</li>
+        </ul>
+
+        <!-- Section 7 -->
+        <h2>📌 ৭. প্রজেক্ট রান করার নিয়ম (How to Run)</h2>
+        <p><strong>ধাপ ১: ব্যাকএন্ড সার্ভার চালু করা</strong></p>
+        <p>VS Code এর টার্মিনালে কমান্ড দিন:</p>
+<pre><code>node server.js</code></pre>
+        <p><em>টার্মিনালে লেখা আসবে: ✅ MySQL Database Connected Safely via Connection Pool!</em></p>
+
+        <p><strong>ধাপ ২: ফ্রন্টএন্ড চালু করা</strong></p>
+        <p>আপনার <code>frontend</code> ফোল্ডারে গিয়ে <code>register.html</code> বা <code>login.html</code> ফাইলটিতে ডাবল ক্লিক করে ব্রাউজারে ওপেন করুন। (অথবা VS Code এ Live Server এক্সটেনশন ব্যবহার করুন)।</p>
+
+        <p><strong>ধাপ ৩: অ্যাপ ব্যবহার করা</strong></p>
+        <p>অ্যাকাউন্ট খুলুন, লগইন করুন এবং ড্যাশবোর্ডে গিয়ে নোট অ্যাড করা শুরু করুন!</p>
+
+        <!-- Warning Section -->
+        <div class="warning-box">
+            <h3>⚠️ সতর্কতা (Database Corruption থেকে বাঁচার উপায়)</h3>
+            <ul>
+                <li><strong>কম্পিউটার বন্ধ করার আগে:</strong> সরাসরি পিসি শাটডাউন করবেন না। অবশ্যই XAMPP কন্ট্রোল প্যানেল ওপেন করে Apache এবং MySQL এর <strong>Stop</strong> বাটনে ক্লিক করবেন। তারপর XAMPP কেটে পিসি বন্ধ করবেন।</li>
+                <li><strong>সার্ভার বন্ধ করা:</strong> VS Code টার্মিনালে সার্ভার চলাকালীন বন্ধ করতে চাইলে কি-বোর্ডে <code>Ctrl + C</code> চাপবেন।</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>

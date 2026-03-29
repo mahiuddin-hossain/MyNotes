@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viva Preparation (Bilingual) - MyNote</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            margin: 0;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            color: #0f172a;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #64748b;
+            font-size: 18px;
+        }
+
+        .category-title {
+            background: #2563eb;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+        }
+
+        .qa-card {
+            background: #ffffff;
+            border-left: 5px solid #3b82f6;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s;
+        }
+
+        .qa-card:hover {
+            transform: translateX(5px);
+        }
+
+        .question-en {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1e293b;
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+
+        .question-bn {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            color: #0284c7;
+            margin-top: 0;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #e2e8f0;
+        }
+
+        .q-mark {
+            color: #dc2626;
+            margin-right: 8px;
+        }
+
+        .answer-en {
+            color: #475569;
+            margin: 0 0 10px 0;
+            font-size: 15px;
+        }
+
+        .answer-bn {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            color: #334155;
+            background: #f1f5f9;
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin: 0;
+            font-size: 15px;
+            border-left: 3px solid #94a3b8;
+        }
+
+        .answer-en strong,
+        .answer-bn strong {
+            color: #0f172a;
+        }
+
+        /* Color variations for categories */
+        .tech-front {
+            border-left-color: #f59e0b;
+        }
+
+        .tech-back {
+            border-left-color: #10b981;
+        }
+
+        .tech-db {
+            border-left-color: #8b5cf6;
+        }
+
+        .pro-tip {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            background: #fef2f2;
+            border: 1px solid #fca5a5;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 40px;
+            color: #991b1b;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>🎓 Viva Preparation Guide (Bilingual)</h1>
+            <p>Project: <strong>MyNote - Full Stack Web App</strong></p>
+        </div>
+
+        <!-- Non-Technical Questions -->
+        <div class="category-title">🎯 General Questions (সাধারণ প্রশ্ন)</div>
+
+        <div class="qa-card">
+            <h3 class="question-en"><span class="q-mark">Q.</span> What is the main purpose of your project?</h3>
+            <h4 class="question-bn">প্র: আপনার প্রজেক্টের মূল উদ্দেশ্য কী?</h4>
+            <p class="answer-en"><strong>Ans:</strong> My project is a Full Stack Note Taking Application named
+                "MyNote". Its main purpose is to allow users to register, login securely, and manage their personal
+                notes (CRUD operations) with a simple UI.</p>
+            <p class="answer-en"><strong>উ:</strong> এটি একটি ফুল-স্ট্যাক নোট টেকিং অ্যাপ। এর মূল উদ্দেশ্য হলো ইউজাররা
+                যেন অ্যাকাউন্ট খুলে নিরাপদে লগইন করতে পারে এবং তাদের পার্সোনাল নোটগুলো সুন্দর একটি ইন্টারফেসে সেভ, এডিট
+                বা ডিলিট (CRUD) করতে পারে।</p>
+        </div>
+
+        <div class="qa-card">
+            <h3 class="question-en"><span class="q-mark">Q.</span> Why did you choose Node.js and MySQL for this
+                project?</h3>
+            <h4 class="question-bn">প্র: এই প্রজেক্টের জন্য আপনি Node.js এবং MySQL কেন বেছে নিয়েছেন?</h4>
+            <p class="answer-en"><strong>Ans:</strong> Node.js allows me to build fast REST APIs using JavaScript (same
+                as frontend). MySQL is perfect because notes and users have a relational structure (one user has many
+                notes).</p>
+            <p class="answer-bn"><strong>উ:</strong> Node.js ব্যবহার করেছি কারণ ফ্রন্টএন্ড এবং ব্যাকএন্ড দুই জায়গাতেই
+                জাভাস্ক্রিপ্ট দিয়ে কাজ করা যায়, যা API বানাতে খুব সহজ। আর MySQL বেছে নিয়েছি কারণ ইউজার এবং নোটের মধ্যে
+                একটি রিলেশনাল স্ট্রাকচার (One-to-Many Relation) আছে।</p>
+        </div>
+
+        <div class="qa-card">
+            <h3 class="question-en"><span class="q-mark">Q.</span> What was the biggest challenge you faced during
+                development?</h3>
+            <h4 class="question-bn">প্র: প্রজেক্ট বানানোর সময় সবচেয়ে বড় চ্যালেঞ্জ কী ছিল?</h4>
+            <p class="answer-en"><strong>Ans:</strong> The biggest challenge was database connection handling.
+                Initially, sending multiple requests crashed my XAMPP database. I fixed this by using a MySQL Connection
+                Pool.</p>
+            <p class="answer-bn"><strong>উ:</strong> সবচেয়ে বড় চ্যালেঞ্জ ছিল ডাটাবেস ক্র্যাশ করা। শুরুতে বারবার
+                রিকোয়েস্ট পাঠালে XAMPP MySQL করাপ্ট হয়ে যাচ্ছিল। পরে আমি সিঙ্গেল কানেকশনের বদলে 'Connection Pool'
+                ব্যবহার করে এই সমস্যার সমাধান করেছি।</p>
+        </div>
+
+        <div class="qa-card">
+            <h3 class="question-en"><span class="q-mark">Q.</span> If you had more time, how would you improve this
+                project?</h3>
+            <h4 class="question-bn">প্র: যদি আরও সময় পেতেন, তাহলে প্রজেক্টে কী কী ইম্প্রুভ করতেন?</h4>
+            <p class="answer-en"><strong>Ans:</strong> Currently, passwords are saved as plain text. In the future, I
+                would use Bcrypt.js to hash passwords for security and implement JWT (JSON Web Tokens) for
+                authentication.</p>
+            <p class="answer-bn"><strong>উ:</strong> বর্তমানে পাসওয়ার্ড ডাটাবেসে প্লেইন টেক্সট হিসেবে সেভ হচ্ছে।
+                ভবিষ্যতে আমি Bcrypt.js দিয়ে পাসওয়ার্ড হ্যাশ (Hash) করবো এবং সিকিউরিটির জন্য লোকাল স্টোরেজের বদলে JWT
+                (JSON Web Token) ব্যবহার করবো।</p>
+        </div>
+
+        <!-- Frontend Questions -->
+        <div class="category-title" style="background: #d97706;">🎨 Frontend (HTML, CSS, JS) Questions</div>
+
+        <div class="qa-card tech-front">
+            <h3 class="question-en"><span class="q-mark">Q.</span> How are you keeping the user logged in?</h3>
+            <h4 class="question-bn">প্র: ইউজার যে লগইন করা আছে, সেটা কীভাবে ধরে রাখছেন?</h4>
+            <p class="answer-en"><strong>Ans:</strong> When a user logs in, I save their ID and Name in the browser's
+                LocalStorage. The dashboard checks LocalStorage; if the ID is missing, it redirects to the login page.
+            </p>
+            <p class="answer-bn"><strong>উ:</strong> ইউজার লগইন করলে ব্যাকএন্ড থেকে তার ID ব্রাউজারের LocalStorage-এ সেভ
+                করে রাখি। ড্যাশবোর্ডে যাওয়ার পর জাভাস্ক্রিপ্ট চেক করে যে LocalStorage-এ ডেটা আছে কি না। না থাকলে তাকে
+                লগইন পেজে পাঠিয়ে দেয়।</p>
+        </div>
+
+        <div class="qa-card tech-front">
+            <h3 class="question-en"><span class="q-mark">Q.</span> How does your frontend communicate with the backend?
+            </h3>
+            <h4 class="question-bn">প্র: আপনার ফ্রন্টএন্ড কীভাবে ব্যাকএন্ডের সাথে ডেটা আদান-প্রদান করে?</h4>
+            <p class="answer-en"><strong>Ans:</strong> I used the built-in JavaScript Fetch API with async/await to send
+                HTTP requests to the Node.js backend.</p>
+            <p class="answer-bn"><strong>উ:</strong> আমি জাভাস্ক্রিপ্টের বিল্ট-ইন Fetch API ব্যবহার করেছি। async/await
+                দিয়ে ব্যাকএন্ডের API URL-এ HTTP রিকোয়েস্ট (GET, POST, PUT, DELETE) পাঠাই এবং রেসপন্স নিয়ে UI আপডেট করি।
+            </p>
+        </div>
+
+        <div class="qa-card tech-front">
+            <h3 class="question-en"><span class="q-mark">Q.</span> How did you create the Add/Edit Note Popup (Modal)?
+            </h3>
+            <h4 class="question-bn">প্র: Add/Edit Note-এর পপআপ (Modal) কীভাবে বানিয়েছেন?</h4>
+            <p class="answer-en"><strong>Ans:</strong> I used CSS position fixed and opacity 0 to hide it. When the '+'
+                button is clicked, JS adds an 'active' class that changes opacity to 1.</p>
+            <p class="answer-bn"><strong>উ:</strong> CSS-এ <code>position: fixed</code> এবং <code>opacity: 0</code> দিয়ে
+                মডালটি লুকিয়ে রেখেছি। যখন ইউজার '+' বাটনে ক্লিক করে, তখন জাভাস্ক্রিপ্ট দিয়ে একটি 'active' ক্লাস অ্যাড
+                করে দিই, ফলে মডালটি স্ক্রিনে ভেসে ওঠে।</p>
+        </div>
+
+        <!-- Backend Questions -->
+        <div class="category-title" style="background: #059669;">⚙️ Backend (Node.js & Express) Questions</div>
+
+        <div class="qa-card tech-back">
+            <h3 class="question-en"><span class="q-mark">Q.</span> What is Express.js and why did you use it?</h3>
+            <h4 class="question-bn">প্র: Express.js কী এবং এটি কেন ব্যবহার করেছেন?</h4>
+            <p class="answer-en"><strong>Ans:</strong> Express is a minimal framework for Node.js. It simplifies
+                creating routes and handling HTTP requests compared to raw Node.js.</p>
+            <p class="answer-bn"><strong>উ:</strong> Express.js হলো Node.js-এর একটি ফ্রেমওয়ার্ক। র-নোড.জেএস (Raw
+                Node.js) দিয়ে API বানানো বেশ কঠিন। এক্সপ্রেস ব্যবহার করে খুব সহজেই রাউটিং (যেমন: /login, /notes) এবং
+                HTTP রিকোয়েস্ট হ্যান্ডেল করা যায়।</p>
+        </div>
+
+        <div class="qa-card tech-back">
+            <h3 class="question-en"><span class="q-mark">Q.</span> What is CORS? Why is it used in your server.js?</h3>
+            <h4 class="question-bn">প্র: CORS কী? আপনার server.js ফাইলে এটি কেন ব্যবহার করেছেন?</h4>
+            <p class="answer-en"><strong>Ans:</strong> CORS stands for Cross-Origin Resource Sharing. It allows my
+                frontend (running on one port) to access my backend APIs (running on port 3000).</p>
+            <p class="answer-bn"><strong>উ:</strong> আমার ফ্রন্টএন্ড এবং ব্যাকএন্ড আলাদা পোর্টে চলে। ব্রাউজার সিকিউরিটির
+                জন্য এক পোর্ট থেকে অন্য পোর্টে ডেটা পাঠাতে বাধা দেয়। CORS মিডেলওয়্যার ব্যবহার করলে এই বাধা থাকে না এবং
+                ফ্রন্টএন্ড ব্যাকএন্ডের API অ্যাক্সেস করতে পারে।</p>
+        </div>
+
+        <div class="qa-card tech-back">
+            <h3 class="question-en"><span class="q-mark">Q.</span> Explain the REST API methods you used.</h3>
+            <h4 class="question-bn">প্র: প্রজেক্টে ব্যবহার করা REST API মেথডগুলো বুঝিয়ে বলুন।</h4>
+            <p class="answer-en"><strong>Ans:</strong> POST (to create data), GET (to read data), PUT (to update data),
+                and DELETE (to remove data).</p>
+            <p class="answer-bn"><strong>উ:</strong> আমি ৪টি মেথড ব্যবহার করেছি: ১. POST (ডেটা অ্যাড বা লগইন করতে), ২.
+                GET (সব নোট ডাটাবেস থেকে দেখতে), ৩. PUT (নোট আপডেট করতে), ৪. DELETE (নোট মুছতে)।</p>
+        </div>
+
+        <!-- Database Questions -->
+        <div class="category-title" style="background: #7c3aed;">🗄️ Database (MySQL) Questions</div>
+
+        <div class="qa-card tech-db">
+            <h3 class="question-en"><span class="q-mark">Q.</span> What tables did you create and how are they related?
+            </h3>
+            <h4 class="question-bn">প্র: আপনি কী কী টেবিল তৈরি করেছেন এবং তাদের মধ্যে সম্পর্ক (Relation) কেমন?</h4>
+            <p class="answer-en"><strong>Ans:</strong> I created <code>users</code> and <code>notes</code> tables. They
+                have a One-to-Many relationship using the user id as a Foreign Key in the notes table.</p>
+            <p class="answer-bn"><strong>উ:</strong> আমি users এবং notes নামে দুটি টেবিল বানিয়েছি। এদের মধ্যে
+                One-to-Many রিলেশন আছে। কানেকশনের জন্য users টেবিলের ID-কে notes টেবিলে Foreign Key (user_id) হিসেবে
+                ব্যবহার করেছি।</p>
+        </div>
+
+        <div class="qa-card tech-db">
+            <h3 class="question-en"><span class="q-mark">Q.</span> What is `ON DELETE CASCADE` in your database?</h3>
+            <h4 class="question-bn">প্র: ডাটাবেসে `ON DELETE CASCADE` এর কাজ কী?</h4>
+            <p class="answer-en"><strong>Ans:</strong> It means if a user is deleted from the users table, all their
+                notes in the notes table will be automatically deleted.</p>
+            <p class="answer-bn"><strong>উ:</strong> Foreign Key বানানোর সময় এটি ব্যবহার করেছি। এর মানে হলো, যদি users
+                টেবিল থেকে কোনো ইউজারকে ডিলিট করা হয়, তবে notes টেবিল থেকে ওই ইউজারের সব নোট অটোমেটিক ডিলিট হয়ে যাবে।
+            </p>
+        </div>
+
+        <div class="qa-card tech-db">
+            <h3 class="question-en"><span class="q-mark">Q.</span> What is a Connection Pool? Why didn't you use a
+                single connection?</h3>
+            <h4 class="question-bn">প্র: Connection Pool কী? আপনি সিঙ্গেল কানেকশন কেন ব্যবহার করেননি?</h4>
+            <p class="answer-en"><strong>Ans:</strong> A Connection Pool is a cache of database connections. A single
+                connection opens and closes for every request, which crashes XAMPP. A pool handles multiple requests
+                simultaneously, keeping the database safe.</p>
+            <p class="answer-bn"><strong>উ:</strong> Connection Pool হলো একাধিক ডাটাবেস কানেকশনের একটি রিজার্ভ ব্যবস্থা।
+                সিঙ্গেল কানেকশনে বারবার রিকোয়েস্ট গেলে ডাটাবেস ওভারলোড হয়ে ক্র্যাশ করতে পারে। কিন্তু Pool ব্যবহার করলে
+                নির্দিষ্ট কিছু কানেকশন একসাথে অনেক রিকোয়েস্ট হ্যান্ডেল করতে পারে, ফলে ডাটাবেস ক্র্যাশ করে না।</p>
+        </div>
+
+        <!-- Pro Tip Section -->
+        <div class="pro-tip">
+            <strong>💡 ভাইভার জন্য টিপস (Pro-Tip):</strong>
+            <br>
+            স্যাররা যদি জিজ্ঞেস করেন, <i>"এই প্রজেক্টের কোড কি তুমি নিজে করেছ?"</i>
+            <br>
+            তখন সাহসের সাথে বলবেন, <i>"হ্যাঁ স্যার। আমি প্রজেক্টের জন্য CORS, Connection Pool, এবং Foreign Key নিজে
+                ইমপ্লিমেন্ট করেছি যেন ডাটাবেস ক্র্যাশ না করে।"</i> এগুলো টেকনিক্যাল শব্দ, যা শুনলে স্যাররা বুঝবেন আপনি
+            সত্যিই কাজটা বুঝে করেছেন!
+        </div>
+
+    </div>
+
+</body>
+
+</html>

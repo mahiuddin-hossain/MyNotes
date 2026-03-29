@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MyNote - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <h2>MyNote 📝</h2>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <span style="font-weight: 600;">Hi, <span id="userNameDisplay"></span></span>
+            <button class="btn-logout" onclick="logout()">Logout</button>
+        </div>
+    </div>
+
+    <!-- Main Content Grid -->
+    <div class="main-container">
+        <div id="notesContainer" class="notes-grid">
+            <!-- Notes will be loaded here -->
+        </div>
+    </div>
+
+    <!-- Floating Action Button -->
+    <button class="fab" onclick="openModal()">+</button>
+
+    <!-- Modal Popup for Add/Edit -->
+    <div class="modal-overlay" id="noteModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Add New Note</h2>
+                <button class="close-modal" onclick="closeModal()">&times;</button>
+            </div>
+            <input type="hidden" id="noteId">
+            <input type="text" id="title" placeholder="Note Title" required>
+            <textarea id="content" placeholder="Write something awesome..." rows="5" required></textarea>
+            <button onclick="saveNote()" id="saveBtn">Save Note</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
